@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.env
+# self-improve-suggestions keeps its review state here
+.self-improver/
+# reconciliation-assistant working files and review workbooks
+work/
+.work/
+*.xlsx
+# video-watcher test and run folders
+testdata/
+testcfg/
+watch-*/
