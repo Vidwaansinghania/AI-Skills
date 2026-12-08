@@ -1,5 +1,9 @@
 # AI Skills
 
+![Terminal demo of reconciliation-assistant: the script flags 12 of 100 budget lines, fails a draft with a wrong figure, then passes all 12 once it is fixed](assets/demo.gif)
+
+<sub>One of the seven, [reconciliation-assistant](skills/reconciliation-assistant), on its synthetic sample data. The wrong figure was planted to show the check; output is trimmed to two of the 12 lines.</sub>
+
 Seven AI skills for finance, writing and getting better results from a coding agent. Each one is a plain Markdown prompt (`SKILL.md`) in the open [Agent Skills](https://agentskills.io) format, some with a small Python script, so they work with Claude, Codex, Gemini, Copilot, Cursor or any model that can load a prompt.
 
 [Skills](#skills) · [Investment committee](#investment-committee) · [Install](#install) · [Layout](#layout) · [Licence](#licence)
